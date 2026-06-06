@@ -1,0 +1,49 @@
+{
+  "name": "captura",
+  "version": "1.0.0",
+  "description": "Logiciel de capture d'écran et enregistrement vidéo",
+  "main": "main.js",
+  "author": "Devlaubin",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder",
+    "build-win": "electron-builder --win",
+    "build-mac": "electron-builder --mac",
+    "build-linux": "electron-builder --linux"
+  },
+  "build": {
+    "appId": "com.captura.app",
+    "productName": "Captura",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "portable",
+      "icon": "assets/icon.ico"
+    },
+    "mac": {
+      "target": "dmg",
+      "icon": "assets/icon.icns"
+    },
+    "linux": {
+      "target": "AppImage",
+      "icon": "assets/icon.png"
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "Devlaubin",
+        "repo": "Captura"
+      }
+    ]
+  },
+  "devDependencies": {
+    "electron": "^35.7.5",
+    "electron-builder": "^26.8.1"
+  },
+  "dependencies": {
+    "app-builder-bin": "^4.2.0",
+    "builder-util": "^26.15.0",
+    "electron-updater": "^4.6.5"
+  }
+}
