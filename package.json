@@ -1,6 +1,6 @@
 {
   "name": "captura",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Logiciel de capture d'écran et enregistrement vidéo",
   "main": "main.js",
   "author": "Devlaubin",
@@ -44,6 +44,7 @@
   "dependencies": {
     "app-builder-bin": "^4.2.0",
     "builder-util": "^26.15.0",
+    "electron-log": "^5.4.4",
     "electron-updater": "^4.6.5"
   }
 }
